@@ -1,0 +1,171 @@
+﻿{"frames": [
+
+{
+	"filename": "anim0000",
+	"frame": {"x":1,"y":51,"w":34,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0001",
+	"frame": {"x":1,"y":51,"w":34,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0002",
+	"frame": {"x":106,"y":85,"w":25,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0003",
+	"frame": {"x":106,"y":85,"w":25,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0004",
+	"frame": {"x":234,"y":1,"w":16,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0005",
+	"frame": {"x":234,"y":1,"w":16,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0006",
+	"frame": {"x":132,"y":85,"w":25,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0007",
+	"frame": {"x":132,"y":85,"w":25,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0008",
+	"frame": {"x":1,"y":85,"w":34,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0009",
+	"frame": {"x":36,"y":85,"w":34,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0010",
+	"frame": {"x":71,"y":85,"w":34,"h":33},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":8,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0011",
+	"frame": {"x":51,"y":49,"w":35,"h":35},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":7,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0012",
+	"frame": {"x":99,"y":47,"w":36,"h":37},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":6,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0013",
+	"frame": {"x":146,"y":46,"w":38,"h":38},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":5,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0014",
+	"frame": {"x":191,"y":44,"w":40,"h":40},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":4,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0015",
+	"frame": {"x":191,"y":1,"w":42,"h":42},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0016",
+	"frame": {"x":146,"y":1,"w":44,"h":44},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0017",
+	"frame": {"x":99,"y":1,"w":46,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0018",
+	"frame": {"x":51,"y":1,"w":47,"h":47},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}
+,{
+	"filename": "anim0019",
+	"frame": {"x":1,"y":1,"w":49,"h":49},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+}],
+"meta": {
+	"app": "Adobe Flash CS6",
+	"version": "12.0.2.529",
+	"image": "get_coin.png",
+	"format": "RGBA8888",
+	"size": {"w":256,"h":128},
+	"scale": "1"
+}
+}
